@@ -1,0 +1,268 @@
+[
+    {
+        "id": 1,
+        "name": "Мефедрон | Мука ",
+        "price": 4700,
+        "desc": "страна: 🇷🇺 Россия чистота: HQ >95% палитра: Бело-кремовый",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 2,
+        "name": "Мефедрон | Пудра ",
+        "price": 3300.00,
+        "desc": "страна: 🇷🇺 Россия чистота: VHQ >98% палитра: Бело-бежевая",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad1.webp"
+        ],
+        "rating": "★★★★☆"
+    },
+    {
+        "id": 3,
+        "name": "Мефедрон | Crystal ",
+        "price": 5490,
+        "desc": "страна: 🇷🇺 Россия чистота: VHQ >98% палитра: Бело-бежевый",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad2.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 4,
+        "name": "MDMA | Crystal ",
+        "price": 6200,
+        "desc": "страна: 🇵🇱 Польша чистота: HQ >95% палитра: Медовый",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad4.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 5,
+        "name": "Эфедрин | Мука",
+        "price": 4000.00,
+        "desc": "страна: 🇧🇪 Бельгия чистота: VHQ >98% палитра: Аптечный",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 6,
+        "name": "Кетамин | Мука ",
+        "price": 5490,
+        "desc": "страна: 🇧🇪 Бельгия чистота: VHQ >98% палитра: Аптечный",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad6.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 7,
+        "name": "Амфетамин | Мука ",
+        "price": 1700,
+        "desc": "страна: 🇷🇺 Россия чистота: VHQ >98% палитра: Белый цвет",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad7.webp","7.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 8,
+        "name": "Метамфетамин | Crysta",
+        "price": 6800,
+        "desc": "страна: 🇺🇦 Украина чистота: VHQ >98% палитра: Белый цвет",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad8.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 9,
+        "name": "Альфа PVP | Мука  ",
+        "price": 5900,
+        "desc": "страна: 🇷🇺 Россия чистота: HQ >95% палитра: Бело-бежевая",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad9.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 10,
+        "name": "Альфа PVP | Crystal ",
+        "price": 5070,
+        "desc": "страна: 🇷🇺 Россия чистота: VHQ >98% палитра: Бело-бежевый ",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad10.jpg"
+        ],
+        "rating": "★★★★☆"
+    },
+    {
+        "id": 11,
+        "name": "Альфа PVP | Crystal ",
+        "price": 3100,
+        "desc": "страна: 🇷🇺 Россия чистота: HQ >95% палитра: Синий оттенок ",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad11.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 12,
+        "name": "Альфа PVP | Crystal ",
+        "price": 3000,
+        "desc": "страна: 🇷🇺 Россия чистота: HQ >95% палитра: Красный ",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad12.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 13,
+        "name": "Крэк",
+        "price": 13500,
+        "desc": "страна: 🇷🇺 Россия чистота: VHQ >98% палитра: На соде",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad13.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 14,
+        "name": "Кокаин | Easy",
+        "price": 8800,
+        "desc": "страна: 🇨🇱 Чили чистота: HQ >80% палитра: Белая пыль",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad14.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 15,
+        "name": "Кокаин | Medium ",
+        "price": 10300,
+        "desc": "страна: 🇨🇱 Чили чистота: HQ >80% палитра: Белая пыль",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad15.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 16,
+        "name": "Кокаин | Hard ",
+        "price": 9800,
+        "desc": "страна: 🇪🇨 Эквадор чистота: VHQ >98% палитра: Fish scale",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad16.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 17,
+        "name": "План",
+        "price": 750,
+        "desc": "страна: 🇷🇺 Россия чистота: TGK >5% палитра: Вторсырьё",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad17.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 18,
+        "name": "Шишки | Easy ",
+        "price": 2400,
+        "desc": "страна: 🇷🇺 Россия чистота: TGK >15% палитра: Землянистый вкус",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad18.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 19,
+        "name": "Шишки | Medium ",
+        "price": 4885,
+        "desc": "страна: 🇨🇦 Канада чистота: TGK >19% палитра: Фруктовый вкус с нотками сандала",
+        "imgs": ["jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad19.webp"],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 20,
+        "name": "Шишки | Hard ",
+        "price": 2900,
+        "desc": "страна: 🇨🇦 Канада чистота: TGK >25% палитра: Фруктовые тона",
+        "imgs": ["jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad20.webp"],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 21,
+        "name": "Гашиш | Gold ",
+        "price": 1530,
+        "desc": "страна: 🇷🇺 Россия чистота: TGK >50% палитра: Свежий вкус с нотками мяты",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad21.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 22,
+        "name": "Гашиш | Easy ",
+        "price": 2500,
+        "desc": "страна: 🇷🇺 Россия чистота: TGK >30% палитра: Суховатый, выдержанный",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad22.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 23,
+        "name": "Гашиш | Medium ",
+        "price": 2100,
+        "desc": "страна: 🇪🇸 Испания чистота: TGK >40% палитра: Древесный вкус с медовыми нотами",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad23.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 24,
+        "name": "Гашиш | Hard ",
+        "price": 1900,
+        "desc": "страна: 🇪🇸 Испания чистота: TGK >50% палитра: Сладковатый вкус с нотами цитруса",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad24.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 25,
+        "name": "Героин | 777 ",
+        "price": 7400,
+        "desc": "страна: 🇦🇫 Афганистан чистота: HQ >80% палитра: Бурый оттенок",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad25.jpg"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 26,
+        "name": "Героин | 888 ",
+        "price": 8800,
+        "desc": "страна: 🇦🇫 Афганистан чистота: HQ >85% палитра: Бурый оттенок",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad26.webp"
+        ],
+        "rating": "★★★★★"
+    },
+    {
+        "id": 27,
+        "name": "Героин | 999 ",
+        "price": 6990,
+        "desc": "страна: 🇦🇫 Афганистан чистота: VHQ >98% палитра: Светлый оттенок",
+        "imgs": [
+            "jnhhp27t2xaqodaqc7lt5pfexppjnqksai2fhqevzqp5j77zdwazpiad27.webp"
+        ],
+        "rating": "★★★★★"
+    }
+     ]
